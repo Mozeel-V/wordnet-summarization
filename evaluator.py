@@ -1,6 +1,5 @@
 import sys, os, re, json
 from collections import Counter
-import nltk
 from nltk import word_tokenize
 # nltk.download('punkt')
 
